@@ -1,0 +1,10 @@
+.header-img {
+  width: 100%;
+  height: auto;
+}
+
+.mat-mdc-header-row {
+  background-color: #333A40;
+  color: #FFFFFF;
+  font-weight: bold;
+}
